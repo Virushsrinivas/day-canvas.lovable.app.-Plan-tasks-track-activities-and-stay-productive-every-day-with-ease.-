@@ -1,0 +1,2 @@
+# day-canvas.lovable.app.-Plan-tasks-track-activities-and-stay-productive-every-day-with-ease.-
+Daily Planner App is a modern productivity and task management application designed to simplify everyday planning and improve personal organization. The app allows users to create to-do lists, manage daily schedules, track activities, and maintain productive routines through a clean, user-friendly, and distraction-free experience.
